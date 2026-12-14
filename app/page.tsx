@@ -150,8 +150,7 @@ export default function Home() {
             <p className={styles.kicker}>PHD STUDENT / SMART CITIES / AIR QUALITY</p>
             <p className={styles.nameLabel}>Alexandru Luchiian</p>
             <h1>
-              Cities for
-              <span>people.</span>
+              Cities for <span>people.</span>
             </h1>
             <p className={styles.heroText}>
               I design live environmental systems for healthier cities —
@@ -175,10 +174,6 @@ export default function Home() {
 
           <div className={styles.portrait} aria-label="Stylized smart city sensor network">
             <div className={styles.smartCity} aria-hidden="true">
-              <div className={styles.citySky}>
-                <span>LIVE SYSTEM</span>
-                <b>CLUJ-NAPOCA</b>
-              </div>
               <svg className={styles.cityNetwork} viewBox="0 0 520 430" role="presentation">
                 <g className={styles.districtBlocks}>
                   <g className={styles.house}><rect x="42" y="92" width="62" height="38" rx="3" /><path d="M38 92 L73 58 L108 92 Z" /></g>
