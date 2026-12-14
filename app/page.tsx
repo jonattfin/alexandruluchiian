@@ -86,16 +86,22 @@ const education = [
 ];
 
 export default function Home() {
-  const [theme, setTheme] = useState<"light" | "dark">(() => {
-    if (typeof window === "undefined") return "light";
-    const stored = window.localStorage.getItem("alex-theme");
-    if (stored === "dark" || stored === "light") return stored;
-    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-  });
+  const [theme, setTheme] = useState<"light" | "dark">("light");
 
   useEffect(() => {
-    document.documentElement.dataset.theme = theme;
-  }, [theme]);
+    const timeoutId = window.setTimeout(() => {
+      const stored = window.localStorage.getItem("alex-theme");
+      if (stored === "dark" || stored === "light") {
+        setTheme(stored);
+        document.documentElement.dataset.theme = stored;
+      } else {
+        setTheme("light");
+        document.documentElement.dataset.theme = "light";
+      }
+    }, 0);
+
+    return () => window.clearTimeout(timeoutId);
+  }, []);
 
   function toggleTheme() {
     const nextTheme = theme === "light" ? "dark" : "light";

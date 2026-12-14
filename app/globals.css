@@ -8,6 +8,9 @@
   --accent: #58a646;
   --orange: #58a646;
   --muted: #68776b;
+  --inverse: #173126;
+  --inverse-ink: #ffffff;
+  --inverse-muted: #9eb29f;
 }
 
 :root[data-theme="dark"] {
@@ -20,6 +23,9 @@
   --accent: #78bd64;
   --orange: #78bd64;
   --muted: #9caaa5;
+  --inverse: #0b141c;
+  --inverse-ink: #f4f7f5;
+  --inverse-muted: #a9bbb0;
 }
 
 * {

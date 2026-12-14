@@ -183,8 +183,8 @@
   align-items: center;
   justify-content: space-between;
   padding: 0 18px;
-  background: var(--ink);
-  color: #fff;
+  background: var(--inverse);
+  color: var(--inverse-ink);
   font-family: var(--font-geist-mono);
   font-size: 11px;
   text-transform: uppercase;
@@ -221,7 +221,7 @@
   position: absolute;
   width: 420px;
   height: 420px;
-  border: 1px solid rgba(23, 23, 19, 0.18);
+  border: 1px solid color-mix(in srgb, var(--ink) 18%, transparent);
   border-radius: 50%;
 }
 
@@ -269,7 +269,7 @@
   height: 34px;
   padding: 0 12px;
   border: 1px solid var(--line);
-  background: rgba(244, 242, 237, 0.88);
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
   font-family: var(--font-geist-mono);
   font-size: 9px;
   letter-spacing: 0.08em;
@@ -336,8 +336,8 @@
 }
 
 .stackCard:hover {
-  background: var(--ink);
-  color: #fff;
+  background: var(--inverse);
+  color: var(--inverse-ink);
 }
 
 .stackCard span {
@@ -363,7 +363,7 @@
 }
 
 .stackCard:hover p {
-  color: #bbb;
+  color: var(--inverse-muted);
 }
 
 .workSection {
@@ -469,8 +469,8 @@
   position: relative;
   min-height: 280px;
   overflow: hidden;
-  background: var(--ink);
-  color: #fff;
+  background: var(--inverse);
+  color: var(--inverse-ink);
   display: grid;
   place-items: center;
 }
@@ -516,7 +516,7 @@
 .signalVisual i {
   height: 50%;
   align-self: end;
-  background: var(--ink);
+  background: var(--inverse);
   transform-origin: bottom;
   animation: signal 2.4s ease-in-out infinite alternate;
 }
@@ -537,8 +537,8 @@
   overflow: hidden;
   border: 1px solid var(--line);
   background:
-    linear-gradient(rgba(23, 49, 38, 0.055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(23, 49, 38, 0.055) 1px, transparent 1px),
+    linear-gradient(color-mix(in srgb, var(--ink) 6%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--ink) 6%, transparent) 1px, transparent 1px),
     color-mix(in srgb, var(--paper) 92%, var(--green));
   background-size: 32px 32px;
   box-shadow: 0 24px 80px rgba(23, 49, 38, 0.08);
@@ -734,8 +734,8 @@
   display: grid;
   grid-template-columns: 34% 66%;
   border-bottom: 1px solid var(--line);
-  background: var(--ink);
-  color: #fff;
+  background: var(--inverse);
+  color: var(--inverse-ink);
 }
 
 .cityHeading {
